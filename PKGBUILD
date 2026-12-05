@@ -2,7 +2,7 @@
 # Repack dari .deb upstream. Tidak memakai debtap dan tidak build dari source.
 
 pkgname=openmausbot-bin
-pkgver=0.1.195
+pkgver=0.1.196
 pkgrel=1
 pkgdesc='A local-first chat app for running a team of AI agents (repack dari .deb resmi)'
 arch=('x86_64')
@@ -20,8 +20,8 @@ depends=(
 )
 options=('!strip' '!debug')
 noextract=("OpenMausBot-${pkgver}-amd64.deb")
-source=("OpenMausBot-0.1.195-amd64.deb::https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.195/OpenMausBot-0.1.195-amd64.deb")
-sha256sums=('c434b56b95bca07520028d3562ff7b4b300d3801871d1583971f41d623c74193')
+source=("OpenMausBot-0.1.196-amd64.deb::https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.196/OpenMausBot-0.1.196-amd64.deb")
+sha256sums=('42812b7e28d4ee0a9f1cfdf46d1fcabbd5976108a2e8a56883c475e797298c4e')
 
 _deb="OpenMausBot-${pkgver}-amd64.deb"
 
